@@ -95,3 +95,7 @@ body[data-page=home] .foot{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 body:not([data-page=home]) .nav{max-width:1120px;margin:0 auto}
+
+#h-name {
+    font-size: clamp(40px, 6vw, 76px);
+}
