@@ -97,5 +97,5 @@ body[data-page=home] .foot{display:none}
 body:not([data-page=home]) .nav{max-width:1120px;margin:0 auto}
 
 #h-name {
-    font-size: clamp(40px, 6vw, 76px);
+    font-size: clamp(40px, 6vw, 50px);
 }
