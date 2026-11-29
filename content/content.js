@@ -2,7 +2,7 @@
 window.SITE_CONTENT = {
   "version": 1,
   "site": {
-    "name": "Your Name",
+    "name": "Amirhossein Nazari",
     "role": "Water resources engineer and researcher",
     "intro": "I study how floods move through catchments and build tools that make the results easy to explore.",
     "email": "you@example.com",
