@@ -3,19 +3,23 @@ window.SITE_CONTENT = {
   "site": {
     "name": "Amirhossein Nazari",
     "role": "Water resources engineer and researcher",
-    "intro": "",
-    "email": "Amirh.nazari.1996@example.com",
+    "intro": "Water Resources Engineer with research interests in hydrological modelling, data science, and computational water engineering.",
+    "email": "amirh.nazari.1996@gmail.com",
     "location": "Amsterdam, Netherlands",
     "socials": [
       {
         "label": "Google Scholar",
         "url": "https://scholar.google.com/citations?user=cMBXkEIAAAAJ&hl=en"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/Amirh-nz"
       }
-    ]
+    ],
+    "tags": [
+      "Hydrological Modelling and Forecasting",
+      "Machine Learning",
+      "Optimization",
+      "Hydroinformatics",
+      "Hydraulics"
+    ],
+    "photo": "assets/img/1771346e6d37f.jpg"
   },
   "pages": {
     "projects": {
@@ -30,7 +34,7 @@ window.SITE_CONTENT = {
   },
   "about": {
     "paragraphs": [
-      "I am a Water Resources Engineer with an M.Sc. from the University of Tehran, which I completed in 2021. \nI am interested in learning about new technologies and deploying them to address water resources problems. I enjoy exploring different tools and methods, particularly in hydrological modeling, data analysis, and machine learning, and seeing how they can help us better understand and address real-world water resources challenges."
+      "I am a Water Resources Engineer with an M.Sc. from the University of Tehran, which I completed in 2021. I am interested in learning about new technologies and deploying them to address water resources problems. I enjoy exploring different tools and methods, particularly in hydrological modeling, data analysis, and machine learning, and seeing how they can help us better understand and address real-world water resources challenges."
     ],
     "interests": [
       "Hydrological Modelling and Forecasting",
@@ -41,14 +45,14 @@ window.SITE_CONTENT = {
     ],
     "timeline": [
       {
+        "period": "2021 to now",
         "title": "Independent Researcher (Seeking PhD Opportunities)",
-        "place": "",
-        "period": "2021-Now"
+        "place": "Your institution"
       },
       {
-        "period": "2025 to now",
-        "title": "Technical Engineer",
-        "place": "KPC (Pump Manufacturing)"
+        "title": "Fluid Mechanics Engineer",
+        "place": "KPC Co. (Pump Manufacturer)",
+        "period": "2025 to Now"
       },
       {
         "period": "2019 to 2021",
@@ -60,24 +64,28 @@ window.SITE_CONTENT = {
         "place": "University of Tehran",
         "period": "2014 to 2019"
       }
-    ]
+    ],
+    "gallery": [],
+    "photo": "assets/img/1771346e6d37f.jpg"
   },
   "projects": [
     {
       "id": "flood-interactive-simulation",
       "title": "Flood Interactive Simulation",
-      "year": "2025",
+      "year": "2026",
       "status": "Live demo",
       "summary": "A 3D playback of a HEC-RAS 2D unsteady flood simulation that runs in the browser.",
-      "description": "The model results are packed into a single compressed file and drawn as a terrain with a moving water surface. You can switch between depth and velocity colouring, follow flow streaks, scrub the hydrograph, and click anywhere on the map to read water depth and speed at that point.",
+      "description": "This project is an interactive flood simulator that reconstructs the October 2025 flood event in a section of the San Juan River near Pagosa Springs, Colorado, using USGS Water Data and the HEC-RAS 2D hydraulic model. The simulation results are integrated into a web-based application that provides interactive 3D visualization of flood extent, water levels, and the temporal evolution of the event. The project aims to make hydraulic simulation results more accessible through interactive visualization and to explore the integration of process-based modelling with surrogate machine learning models for faster flood simulation and analysis.",
       "tags": [
         "HEC-RAS 2D",
         "Three.js",
         "WebGL",
-        "Flood modelling"
+        "Flood modelling",
+        "San Juan River Colorado"
       ],
       "link": "apps/flood-simulator/index.html",
-      "linkLabel": "Open the simulation"
+      "linkLabel": "Open the simulation",
+      "image": "assets/img/14d455dd5b1cee.jpg"
     }
   ],
   "publications": [
@@ -95,7 +103,7 @@ window.SITE_CONTENT = {
       "venue": "Journal of Hydrology",
       "year": "2025",
       "type": "Journal article",
-      "link": "10.1016/j.jhydrol.2025.133044"
+      "link": "https://doi.org/10.1016/j.jhydrol.2025.133044"
     },
     {
       "title": "Groundwater level forecasting using empirical mode decomposition and wavelet-based long short-term memory (LSTM) neural networks",
@@ -103,7 +111,7 @@ window.SITE_CONTENT = {
       "venue": "Groundwater for Sustainable Development",
       "year": "2025",
       "type": "Journal article",
-      "link": "10.1016/j.gsd.2024.101397"
+      "link": "https://doi.org/10.1016/j.gsd.2024.101397"
     },
     {
       "title": "Integrated SUSTAIN-SWMM-MCDM approach for optimal selection of LID practices in urban stormwater systems",

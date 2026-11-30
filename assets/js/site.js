@@ -2,7 +2,7 @@
 (() => {
   const KEY = 'portfolio.draft.v1';
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const safeUrl = u => { u = String(u || '').trim(); return /^(https?:|mailto:)/i.test(u) || !/^[a-z][a-z0-9+.-]*:/i.test(u) ? u : '#'; };
+  const safeUrl = u => { u = String(u || '').trim(); return /^(https?:|mailto:|tel:|data:image\/(jpeg|png|webp|gif);base64,)/i.test(u) || !/^[a-z][a-z0-9+.-]*:/i.test(u) ? u : '#'; };
   const ext = u => /^https?:/i.test(u) ? ' target="_blank" rel="noopener"' : '';
   const $ = s => document.querySelector(s);
 
@@ -30,6 +30,9 @@
   const R = {
     home() {
       $('#h-name').textContent = C.site.name; $('#h-role').textContent = C.site.role; $('#h-intro').textContent = C.site.intro;
+      const ph = $('#h-photo'); if (C.site.photo) { ph.src = safeUrl(C.site.photo); ph.alt = C.site.name; ph.hidden = false; }
+      const st = $('#h-status'); st.textContent = C.site.status || ''; st.hidden = !C.site.status;
+      $('#h-tags').innerHTML = (C.site.tags || []).map(t => `<li>${esc(t)}</li>`).join('');
       document.title = C.site.name + ', ' + C.site.role;
     },
     projects() {
@@ -37,7 +40,7 @@
       const L = $('#list');
       L.innerHTML = C.projects.length ? C.projects.map(p => `<article class="item" id="${esc(p.id)}">
         <div class="meta"><b>${esc(p.year)}</b><span>${esc(p.status)}</span></div>
-        <div><h2>${esc(p.title)}</h2><p class="sum">${esc(p.summary)}</p><p>${esc(p.description)}</p>
+        <div>${p.image ? `<img class="p-img" src="${esc(safeUrl(p.image))}" alt="${esc(p.title)}" loading="lazy">` : ''}<h2>${esc(p.title)}</h2><p class="sum">${esc(p.summary)}</p><p>${esc(p.description)}</p>
         ${p.tags && p.tags.length ? `<ul class="tags">${p.tags.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}</div>
         ${p.link ? `<a class="go" href="${esc(safeUrl(p.link))}"${ext(p.link)}>${esc(p.linkLabel || 'Open project')}</a>` : ''}</article>`).join('')
         : '<p class="empty">No projects yet. Add one from the editor.</p>';
@@ -54,10 +57,17 @@
     },
     about() {
       $('#lede').textContent = C.pages.about.lede;
-      const a = C.about;
-      $('#list').innerHTML = `<div class="about"><div>${a.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}</div>
-        <div><h2>Interests</h2><ul>${a.interests.map(i => `<li>${esc(i)}</li>`).join('')}</ul>
-        <h2>Path</h2><ul>${a.timeline.map(t => `<li>${esc(t.title)}<small>${esc(t.place)}, ${esc(t.period)}</small></li>`).join('')}</ul></div></div>`;
+      const a = C.about, k = C.site, link = (u, t) => `<a href="${esc(safeUrl(u))}"${ext(u)}>${esc(t)}</a>`;
+      const contact = [k.email && `<li>${link('mailto:' + k.email, k.email)}</li>`, k.phone && `<li>${link('tel:' + k.phone.replace(/[^+\d]/g, ''), k.phone)}</li>`, k.location && `<li>${esc(k.location)}</li>`,
+        ...(k.socials || []).map(s => `<li>${link(s.url, s.label)}</li>`)].filter(Boolean).join('');
+      const gal = (a.gallery || []).filter(g => g.src);
+      $('#list').innerHTML = `<div class="about${a.photo ? '' : ' no-photo'}">
+        ${a.photo ? `<figure class="a-photo"><img src="${esc(safeUrl(a.photo))}" alt="${esc(k.name)}"></figure>` : ''}
+        <div class="a-text">${a.paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}
+          <h2>Contact</h2><ul class="contact">${contact}</ul>
+          ${gal.length ? `<div class="gallery">${gal.map(g => `<figure><img src="${esc(safeUrl(g.src))}" alt="${esc(g.caption)}" loading="lazy">${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ''}</figure>`).join('')}</div>` : ''}</div>
+        <div class="a-side"><h2>Interests</h2><ul>${a.interests.map(i => `<li>${esc(i)}</li>`).join('')}</ul>
+          <h2>Path</h2><ul>${a.timeline.map(t => `<li>${esc(t.title)}<small>${esc(t.place)}, ${esc(t.period)}</small></li>`).join('')}</ul></div></div>`;
     }
   };
   if (R[page]) { chrome(); R[page](); }   /* admin.html has no data-page: it only needs window.Portfolio */
