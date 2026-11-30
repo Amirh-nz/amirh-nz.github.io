@@ -5,7 +5,7 @@ window.SITE_CONTENT = {
     "role": "Water resources engineer and researcher",
     "intro": "Water Resources Engineer with research interests in hydrological modelling, data science, and computational water engineering.",
     "email": "amirh.nazari.1996@gmail.com",
-    "location": "Amsterdam, Netherlands",
+    "location": "Tehran, IR",
     "socials": [
       {
         "label": "Google Scholar",
