@@ -19,7 +19,7 @@ window.SITE_CONTENT = {
       "Hydroinformatics",
       "Hydraulics"
     ],
-    "photo": "assets/img/1771346e6d37f.jpg"
+    "photo": "assets/img/profile.jpg"
   },
   "pages": {
     "projects": {
@@ -66,7 +66,7 @@ window.SITE_CONTENT = {
       }
     ],
     "gallery": [],
-    "photo": "assets/img/1771346e6d37f.jpg"
+    "photo": "assets/img/profile.jpg"
   },
   "projects": [
     {
