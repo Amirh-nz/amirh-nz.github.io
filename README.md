@@ -1,1 +1,3 @@
-
+This project is an interactive flood simulator that reconstructs the October 2025 flood event in a section of the San Juan River near Pagosa Springs, Colorado, using USGS Water Data and the HEC-RAS 2D hydraulic model. 
+The simulation results are integrated into a web-based application that provides interactive 3D visualization of flood extent, water levels, and the temporal evolution of the event. 
+The project aims to make hydraulic simulation results more accessible through interactive visualization and to explore the integration of process-based modelling with surrogate machine learning models for faster flood simulation and analysis.
