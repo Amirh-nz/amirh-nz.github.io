@@ -85,7 +85,7 @@ window.SITE_CONTENT = {
       ],
       "link": "apps/flood-simulator/index.html",
       "linkLabel": "Open the simulation",
-      "image": "assets/img/14d455dd5b1cee.jpg"
+      "image": "assets/img/12345678.jpg"
     }
   ],
   "publications": [
