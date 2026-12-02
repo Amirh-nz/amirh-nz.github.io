@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Personal website</title>
+<meta name="description" content="Personal website and research portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="home">
+<header class="nav" id="nav"></header>
+<main class="hero" id="hero">
+  <canvas id="water" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <h1 id="h-name"></h1>
+    <p class="role" id="h-role"></p>
+    <p class="status" id="h-status" hidden></p>
+    <p class="intro" id="h-intro"></p>
+    <ul class="tags hero-tags" id="h-tags"></ul>
+    <p class="hero-contact" id="h-contact"></p>
+  </div>
+  <aside class="weather" id="weather" aria-live="polite" aria-label="Local weather"></aside>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="content/content.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="assets/js/hero.js"></script>
+<script src="assets/js/weather.js"></script>
+</body>
+</html>
