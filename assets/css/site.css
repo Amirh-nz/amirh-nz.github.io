@@ -118,7 +118,7 @@ body:not([data-page=home]) .nav{max-width:1120px;margin:0 auto}
   .hero-copy{
     background:rgba(240,248,247,0.5);
     backdrop-filter:blur(8px);
-    -webkit-backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(3px);
     padding:22px 18px;
     border-radius:10px;
     max-width:100%;
