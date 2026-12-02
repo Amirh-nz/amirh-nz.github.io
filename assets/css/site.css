@@ -103,7 +103,7 @@ body:not([data-page=home]) .nav{max-width:1120px;margin:0 auto}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:28px}
 .gallery figure{margin:0}.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
 .gallery figcaption{font-size:.85rem;color:#27505e;margin-top:6px}
-@media(max-width:820px){.about,.about.no-photo{grid-template-areas:"photo" "text" "side"}.a-photo{max-width:320px}}
+@media(max-width:820px){.about,.about.no-photo{grid-template-areas:"photo" "text" "side"}.a-photo{max-width:200px}}
 
 /* home details */
 .status{margin:2px 0 0;font-size:.9rem;color:#27505e}
