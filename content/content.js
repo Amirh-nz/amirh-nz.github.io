@@ -26,7 +26,7 @@ window.SITE_CONTENT = {
     ],
     "interests": ["Hydrological Modelling and Forecasting", "AI/ Machine Learning", "Hydroinformatics", "Optimization", "Hydraulics"],
     "timeline": [
-      { "period": "2021 to now", "title": "Independent Researcher (Seeking PhD Opportunities)", "place": "Your institution" },
+      { "period": "2021 to now", "title": "Independent Researcher (Seeking PhD Opportunities)"},
       { "title": "Fluid Mechanics Engineer", "place": "KPC Co. (Pump Manufacturer)", "period": "2025 to Now" },
       { "period": "2019 to 2021", "title": "MSc, Water Resources Engineering", "place": "University of Tehran" },
       { "title": "BSc, Water Science and Engineering", "place": "University of Tehran", "period": "2014 to 2019" }
